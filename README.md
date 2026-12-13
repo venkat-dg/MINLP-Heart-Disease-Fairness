@@ -1,5 +1,10 @@
 # MINLP-Heart-Disease-Fairness
 
+# TEAM-MEMBERS
+1. BC2025047 Krishna Vivek Toshniwal
+2. BC202585 Samarth Patidar
+3. BC2025110 Venkatachala Darshan Gurumurthy
+
 Sparse, budgeted and fair logistic regression for heart-disease risk, on two datasets (UCI Heart Disease and Z-Alizadeh Sani). Easy problem: L2 logistic regression on all tests. Hard problem: the same loss with at most K tests, a test budget B, and a fairness bound ε between men and women (MINLP).
 
 ## Layout
@@ -24,3 +29,5 @@ python plots.py
 ```
 
 Test costs are assumed illustrative values, not sourced prices.
+
+
